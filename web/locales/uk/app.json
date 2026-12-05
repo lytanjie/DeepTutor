@@ -6943,5 +6943,8 @@
   "Get an API key:": "Отримати API-ключ:",
   "ModelGo website": "Вебсайт ModelGo",
   "Get the provider URL:": "Отримати URL провайдера:",
-  "Configuration documentation": "Документація з налаштування"
+  "Configuration documentation": "Документація з налаштування",
+  "Edit materials": "Редагувати матеріали",
+  "Changes apply from the next turn. Modules and progress are unchanged.": "Зміни застосуються з наступного ходу. Модулі та прогрес не зміняться.",
+  "Some attached materials are no longer available and will be removed when you save:": "Деякі прикріплені матеріали більше недоступні й будуть видалені після збереження:"
 }
